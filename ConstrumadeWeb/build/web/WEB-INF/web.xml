@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+                             https://jakarta.ee/xml/ns/jakartaee/web-app_5_0.xsd"
+         version="5.0">
+
+    <!-- 👥 Clientes -->
+    <servlet>
+        <servlet-name>ClientesServlet</servlet-name>
+        <servlet-class>com.construmade.clientes.ClientesServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ClientesServlet</servlet-name>
+        <url-pattern>/clientes</url-pattern>
+    </servlet-mapping>
+
+    <!-- 📦 Inventario -->
+    <servlet>
+        <servlet-name>InventarioServlet</servlet-name>
+        <servlet-class>com.construmade.inventario.InventarioServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>InventarioServlet</servlet-name>
+        <url-pattern>/inventario</url-pattern>
+    </servlet-mapping>
+
+    <!-- 📝 Servicios -->
+    <servlet>
+        <servlet-name>ServiciosServlet</servlet-name>
+        <servlet-class>com.construmade.servicios.ServiciosServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ServiciosServlet</servlet-name>
+        <url-pattern>/servicios</url-pattern>
+    </servlet-mapping>
+
+    <!-- 🔐 Accesos -->
+    <servlet>
+        <servlet-name>AccesoServlet</servlet-name>
+        <servlet-class>com.construmade.accesos.AccesoServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AccesoServlet</servlet-name>
+        <url-pattern>/accesos</url-pattern>
+    </servlet-mapping>
+
+</web-app>
+
+
+
+
+
+
+
+
+
